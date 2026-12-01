@@ -41,7 +41,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
         <jmh.version>1.37</jmh.version>
-        <junit.version>5.14.4</junit.version>
+        <junit.version>5.14.5</junit.version>
     </properties>
 
     <dependencies>
@@ -73,7 +73,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>build-helper-maven-plugin</artifactId>
-                <version>3.6.2</version>
+                <version>3.8.0</version>
 
                 <executions>
                     <execution>
